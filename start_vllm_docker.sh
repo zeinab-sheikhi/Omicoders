@@ -19,4 +19,4 @@ docker run --runtime nvidia --gpus all \
     --model google/medgemma-4b-it \
     --tensor-parallel-size 1 \
     --enable-auto-tool-choice \
-    --tool-call-parser hermes # hermes is a tool call parser for Qwen models, see https://docs.vllm.ai/en/stable/features/tool_calling.html
+    --tool-call-parser hermes
